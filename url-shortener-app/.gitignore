@@ -1,0 +1,17 @@
+# Node modules
+node_modules/
+dist/
+.env
+
+# Java/Maven files
+target/
+*.class
+.metadata/
+.settings/
+.project
+.classpath
+
+# IDE specific files
+.vscode/
+.idea/
+*.log
